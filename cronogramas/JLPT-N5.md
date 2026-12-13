@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Cronograma desatualizado**
+>
+> Este planejamento foi mantido para fins de registro histórico. Os baralhos, materiais e métodos de estudo foram reorganizados desde sua elaboração, portanto algumas informações não correspondem à estrutura atual do projeto.
+>
+> O planejamento vigente é o [JLPT N4 — 2027](JLPT-N4-2027.md).
+
 # Cronograma JLPT N5 — versão atualizada
 
 **Data atual:** 13/09/2026  
