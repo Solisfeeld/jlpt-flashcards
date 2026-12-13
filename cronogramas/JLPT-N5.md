@@ -21,7 +21,7 @@ https://hirakan.com/en-br/blogs/japanese/jlpt-n5-vocabulary-list
 **Kanji**
 - Fonte: Hirakan
 - Memorização/revisão: KanjiStudy
-- Meta: **10 kanjis por semana**
+- Meta: **10 kanjis por semana (11 na semana 7)**
 
 https://hirakan.com/en-br/blogs/japanese/kanji-jlpt-n5-list
 
@@ -32,7 +32,7 @@ Enquanto ainda houver kanjis do Hirakan:
 ```text
 50 palavras por semana
 +
-10 kanjis por semana
+10 kanjis por semana (11 na semana 7)
 ```
 
 **Não começar ainda** cores, dias, meses, contadores e outros grupos complementares que ficaram faltando.

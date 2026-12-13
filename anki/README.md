@@ -6,7 +6,7 @@
 |---|---:|---|
 | `JLPT-Listening.apkg` | 2.526 | Kaishi: 20 semanas; Core 2000: 14 semanas |
 | `JLPT-Expressions.apkg` | 676 | N4: 7 semanas; N5: grupos originais da Tuttle Publishing |
-| `JLPT-Kanji-Hirakan.apkg` | 325 | N4: 19 semanas; N5: 14 semanas |
+| `JLPT-Kanji-Hirakan.apkg` | 325 | N4: 19 semanas; N5: 13 semanas (11 cartões na semana 07) |
 | `JLPT-Vocabulary-Hirakan.apkg` | 2.760 | N4: 29 semanas; N5: 27 semanas |
 | `JLPT-Vocabulary-Rikai.apkg` | 569 | N5: 7 blocos; N4: 1 bloco |
 
