@@ -1,0 +1,11 @@
+# Pacotes e backups do Anki ficam fora dos commits
+*.apkg
+*.colpkg
+*.anki2
+*.anki21
+*.anki21b
+release-assets/
+
+# Arquivos locais
+.DS_Store
+Thumbs.db
