@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## Não publicado
+
+- Inclusão de 62 apostilas de gramática N4, com 185 pontos na sequência do Bunpro.
+- Separação da preparação em aprendizado gramatical e aplicação prática.
+- Reagendamento dos sábados de prática para depois da conclusão das apostilas (20/02 a 24/07/2027, previsão).
+- Manutenção das metas e do calendário de Anki e KanjiStudy.
+
 ## v1.0.0 — 2026-12-13
 
 - Consolidação dos cinco baralhos para N5 e N4.
