@@ -9,7 +9,7 @@ Coleção de materiais de estudo para o JLPT N5 e N4, com flashcards Anki, apost
 | Compreensão Auditiva | 2.526 | Kaishi 1.5k PT-BR (1.500) e Core 2000 (1.026) |
 | Gramática e Expressões | 676 | N5 (Tuttle Publishing, 347) e N4 (329) |
 | Kanji Sistemático Hirakan | 325 | N5 (131) e N4 (194) |
-| Vocabulário Sistemático Hirakan | 2.760 | N5 (1.327) e N4 (1.433) |
+| Vocabulário Sistemático | 2.760 | N5 (1.327) e N4 (1.433) |
 | Vocabulário Sistemático Rikai | 569 | N5 (514) e N4 (55) |
 | **Total** | **6.856** | |
 
